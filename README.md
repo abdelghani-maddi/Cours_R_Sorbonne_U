@@ -9,17 +9,18 @@ Travaux pratiques, scripts et corrigés du cours.
 | Série | Programme | Organisation |
 | --- | --- | --- |
 | [01 — Préparation et description des données](tp/serie-01-preparation-description/README.md) | Manipulation des tableaux, recodages, valeurs manquantes, jointures, libellés, statistiques descriptives et comparaisons | 10 journées, 220 questions et un dossier de synthèse |
+| [02 — Analyse multivariée et modélisation des données d’enquête](tp/serie-02-analyse-multivariee/README.md) | ACP, AFC, ACM, variables supplémentaires, régressions linéaire et logistique, interactions et probabilités prédites | 10 journées, 120 questions et un dossier de synthèse |
 
 Le [répertoire des séries](tp/README.md) donne accès aux énoncés et aux corrigés.
 
 ## Préparer son travail
 
-Télécharger le dépôt avec **Code → Download ZIP**, puis décompresser le dossier. Ouvrir `Cours_R_Sorbonne_U.Rproj` et exécuter [installation.R](installation.R) pour préparer les bibliothèques.
+Télécharger le dépôt avec **Code → Download ZIP**, puis décompresser le dossier. Ouvrir `Cours_R_Sorbonne_U.Rproj` et exécuter [installation.R](installation.R) pour préparer les bibliothèques. Pour la série 02, exécuter aussi son [installation complémentaire](tp/serie-02-analyse-multivariee/installation.R).
 
-Choisir ensuite le dossier indiqué dans le programme de la série. Enregistrer une copie de l'énoncé dans `travaux/`, sous le nom `j01_nom.R`, `j02_nom.R`, etc. Exécuter les commandes au fur et à mesure avec **Ctrl + Entrée**, ou **Cmd + Entrée** sur Mac. Garder les numéros des questions et écrire les commentaires d'interprétation dans le script.
+Choisir ensuite le dossier indiqué dans le programme de la série. Enregistrer une copie de l'énoncé dans `travaux/`, sous le nom `j01_nom.R`, `j02_nom.R`, etc. Exécuter les commandes au fur et à mesure avec **Ctrl + Entrée**, ou **Cmd + Entrée** sur Mac. Garder les numéros des questions et écrire les commentaires d'interprétation dans le script. Pour distinguer les séries, utiliser des sous-dossiers de `travaux/` ou un préfixe `s01_` / `s02_`.
 
 Les fichiers produits par les exercices sont enregistrés dans `resultats/`. Les dossiers `travaux/` et `resultats/` sont créés par le script d'installation et ne sont pas suivis par Git.
 
 ## Ressources
 
-[Répertoire des fonctions](ressources/index-fonctions.md) · [Jeux de données et unités d'observation](ressources/jeux-de-donnees.md) · [Organisation de l'enseignement](enseignant/README.md)
+[Répertoire des fonctions](ressources/index-fonctions.md) · [Jeux de données et unités d'observation](ressources/jeux-de-donnees.md) · [Repères méthodologiques de la série 02](tp/serie-02-analyse-multivariee/ressources/methodes.md) · [Organisation de l'enseignement](enseignant/README.md)
