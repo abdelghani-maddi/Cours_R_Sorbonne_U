@@ -39,6 +39,11 @@ jobs:
             any::broom
             any::questionr
             any::FactoMineR
+            any::survey
+            any::smd
+            any::flextable
+            any::officer
+            any::writexl
           dependencies: '"hard"'
           cache: always
           install-quarto: false

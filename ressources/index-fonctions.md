@@ -1,4 +1,4 @@
-# Répertoire des fonctions — Série 01
+# Répertoire des fonctions — Série 01 et 01 bis
 
 Les numéros renvoient aux questions des énoncés et des corrigés. Pour consulter la syntaxe dans R : `?nom_de_fonction`, ou `help("nom_de_fonction", package = "nom_du_package")`.
 
@@ -118,6 +118,23 @@ Les numéros renvoient aux questions des énoncés et des corrigés. Pour consul
 `stopifnot()`, `identical()`, `all.equal()`, `near()`, `file.exists()` et `tryCatch()` sont employés tout au long des corrigés. Un contrôle doit porter sur une propriété attendue : une clé unique, un effectif, la conservation des valeurs, une correspondance de codage ou l'égalité de deux calculs indépendants.
 
 Les fonctions de présentation ne remplacent pas ces contrôles. Pour vérifier une cellule de tableau, recalculer la statistique sur les observations concernées, avant arrondi.
+
+## Approfondissement : série 01 bis
+
+| Fonctions et arguments | Où les travailler |
+| --- | --- |
+| Types explicites, statistiques, quartiles, effectifs valides, tableaux larges, contrôles et restitution. | [01 bis, jour 01](../tp/serie-01-bis-tableaux-descriptifs/enonces/01-plan-tableau.R) |
+| Non-réponse vs non-coché, pourcentages de personnes et de mentions, modalités ordinales, IC. | [01 bis, jour 02](../tp/serie-01-bis-tableaux-descriptifs/enonces/02-denominateurs-multiples.R) |
+| Effectifs, pourcentages lignes/colonnes/cellules, marges, khi-deux, Fisher, résidus et V de Cramér. | [01 bis, jour 03](../tp/serie-01-bis-tableaux-descriptifs/enonces/03-croisements.R) |
+| Welch, Student, Wilcoxon, ANOVA, Kruskal-Wallis, tests globaux et post-hoc. | [01 bis, jour 04](../tp/serie-01-bis-tableaux-descriptifs/enonces/04-tests-deux-et-plus.R) |
+| IC, écarts de moyennes/proportions, SMD, OR, Holm et BH. | [01 bis, jour 05](../tp/serie-01-bis-tableaux-descriptifs/enonces/05-ic-tailles-effet.R) |
+| Avant/après, tests appariés, McNemar, sous-populations et tableaux stratifiés. | [01 bis, jour 06](../tp/serie-01-bis-tableaux-descriptifs/enonces/06-appariement-stratification.R) |
+| Poids, effectifs bruts, grappes, strates, IC et tests ajustés au plan. | [01 bis, jour 07](../tp/serie-01-bis-tableaux-descriptifs/enonces/07-ponderations.R) |
+| tbl_continuous, add_stat, tbl_custom_summary, assemblage, fonctions réutilisables. | [01 bis, jour 08](../tp/serie-01-bis-tableaux-descriptifs/enonces/08-statistiques-personnalisees.R) |
+| Thèmes français, en-têtes, notes, formats, gt, Word, Excel et HTML. | [01 bis, jour 09](../tp/serie-01-bis-tableaux-descriptifs/enonces/09-esthetique-exports.R) |
+| Étude sur Histoire de vie 2003 ; tableaux complets, contrôles, note de 500–700 mots. | [01 bis, jour 10](../tp/serie-01-bis-tableaux-descriptifs/enonces/10-dossier-enquete.R) |
+
+Voir le [guide détaillé des tableaux](../tp/serie-01-bis-tableaux-descriptifs/ressources/guide.md).
 
 ## Documentation
 

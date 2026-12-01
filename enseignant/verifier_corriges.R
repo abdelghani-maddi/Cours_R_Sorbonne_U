@@ -5,7 +5,7 @@
 options(width = 110)
 dir.create("resultats/verification", recursive = TRUE, showWarnings = FALSE)
 rapport <- "resultats/verification"
-packages <- c("dplyr", "tibble", "tidyr", "forcats", "stringr", "labelled", "haven", "gtsummary", "gt", "broom", "questionr", "FactoMineR")
+packages <- c("dplyr", "tibble", "tidyr", "forcats", "stringr", "labelled", "haven", "gtsummary", "gt", "broom", "questionr", "FactoMineR", "survey", "smd", "flextable", "officer", "writexl")
 absents <- packages[!vapply(packages, requireNamespace, logical(1), quietly = TRUE)]
 if (length(absents)) stop("Packages manquants : ", paste(absents, collapse = ", "))
 

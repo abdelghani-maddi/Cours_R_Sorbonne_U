@@ -35,9 +35,13 @@ Les questions de tests du jour 09 sont des exercices de lecture des sorties et d
 
 Une erreur de code corrigée et expliquée n'a pas le même statut qu'une commande copiée sans contrôle. Pour le dossier final, demander une courte explication orale d'un recodage, d'une jointure et d'une cellule du tableau.
 
+## Série 01 bis : approfondissement des tableaux statistiques
+
+La [série 01 bis](../tp/serie-01-bis-tableaux-descriptifs/README.md) s'insère entre les bases de préparation et l'analyse multivariée. Les dix journées proposent 100 questions sur les choix de résumé, les dénominateurs, les tests, les contrastes et les tableaux professionnels. Le dernier dossier mobilise les données Histoire de vie 2003 pour préparer la série 02. La [grille spécifique](../tp/serie-01-bis-tableaux-descriptifs/ressources/grille-dossier.md) est indicative. Les jours 07 à 09 peuvent être adaptés en fonction du programme : plans de sondage, statistiques sur mesure et édition.
+
 ## Ajouter une série au fil du programme
 
-Conserver les identifiants des séries distribuées. La série suivante prendra un nom de la forme `tp/serie-02-theme/`, puis `serie-03-theme/`, sans renommer la série 01. Une série comprend un `README.md`, un dossier `enonces/` et un dossier `corriges/`. Les fichiers d'un même exercice portent exactement le même nom dans les deux dossiers.
+Conserver les identifiants des séries distribuées. Une nouvelle série suit la forme `tp/serie-NN-theme/`. La série intermédiaire `tp/serie-01-bis-tableaux-descriptifs/` conserve les identifiants des séries 01 et 02 déjà distribuées. Une série comprend un `README.md`, un dossier `enonces/` et un dossier `corriges/`. Les fichiers d'un même exercice portent exactement le même nom dans les deux dossiers.
 
 Les [modèles d'énoncé](modeles/enonce.R) et de [corrigé](modeles/corrige.R) donnent les rubriques à renseigner. La numérotation `# Q01.`, `# Q02.`, etc. doit être identique dans les deux fichiers. Chaque corrigé recrée ses données, traite toutes les questions, comporte des contrôles et explique les choix d'analyse. Les sorties sont écrites dans `resultats/serie-NN/jNN/`.
 

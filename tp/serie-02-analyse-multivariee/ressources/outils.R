@@ -4,7 +4,9 @@ charger_hdv <- function() {
   if (!requireNamespace("questionr", quietly = TRUE)) {
     stop("Exécuter tp/serie-02-analyse-multivariee/installation.R puis redémarrer R.")
   }
-  d <- questionr::hdv2003
+  e <- new.env(parent = emptyenv())
+  utils::data("hdv2003", package = "questionr", envir = e)
+  d <- e$hdv2003
   stopifnot(nrow(d) == 2000L, !anyDuplicated(d$id))
   d
 }

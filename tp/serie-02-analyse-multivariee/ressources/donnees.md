@@ -2,7 +2,7 @@
 
 | Jeu | Unité | Utilisation | Précaution |
 | --- | --- | --- | --- |
-| `questionr::hdv2003` | Individu (2 000 observations, 20 variables) | Pratiques, AFC, ACM, modèles linéaires et logistiques | Extrait Histoire de vie 2003, sans visée représentative ; poids pédagogique |
+| `hdv2003` (package `questionr`) | Individu (2 000 observations, 20 variables) | Pratiques, AFC, ACM, modèles linéaires et logistiques | Extrait Histoire de vie 2003, sans visée représentative ; poids pédagogique |
 | `datasets::swiss` | Région suisse (47 observations, 1888) | ACP des six indicateurs numériques | Ne pas transposer les associations régionales à des individus |
 
 ## Variables de hdv2003 mobilisées

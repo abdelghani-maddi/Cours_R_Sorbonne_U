@@ -44,6 +44,10 @@ Dans `swiss`, `Fertility` est l'indicateur standardisé de fécondité Ig. `Agri
 
 Ces indicateurs ne doivent pas être interprétés comme les caractéristiques de 47 personnes. Les résumés de la série attribuent le même poids à chaque région. Une association régionale ne permet pas, à elle seule, d'établir la même relation entre individus. Les seuils de regroupement sont des choix d'analyse à documenter.
 
+## Série 01 bis et série 02
+
+La série 01 bis introduit une [enquête fictive documentée](../tp/serie-01-bis-tableaux-descriptifs/ressources/donnees.md), puis l'extrait Histoire de vie 2003 (`hdv2003`, package `questionr`) pour le dossier appliqué. La série 02 prolonge ce travail : voir [sa fiche de données](../tp/serie-02-analyse-multivariee/ressources/donnees.md).
+
 ## Documentation d'origine
 
 Les descriptions, unités et sources détaillées sont celles de l'aide du package `datasets` :
