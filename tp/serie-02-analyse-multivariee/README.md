@@ -2,7 +2,7 @@
 
 **M2 Sociologie — Parcours Évaluation et conseil — Sorbonne Université**
 
-Cette série prolonge la [série 01](../serie-01-preparation-description/README.md). La préparation et la description des données sont supposées acquises. Il s’agit maintenant de construire une question, de choisir une méthode, d’en comprendre les résultats et de restituer une analyse argumentée.
+Cette série prolonge la [série 01](../serie-01-preparation-description/README.md) et la [série 01 bis sur les tableaux descriptifs](../serie-01-bis-tableaux-descriptifs/README.md). La préparation et la description des données sont supposées acquises. Il s’agit maintenant de construire une question, de choisir une méthode, d’en comprendre les résultats et de restituer une analyse argumentée.
 
 Le fil conducteur est l’extrait de l’enquête *Histoire de vie* (Insee, 2003), mis à disposition dans `questionr` : 2 000 enquêtés et 20 variables. L’ACP utilise `swiss` pour disposer de plusieurs indicateurs quantitatifs. Ces données servent à apprendre les méthodes, non à établir des résultats représentatifs de la société contemporaine.
 
