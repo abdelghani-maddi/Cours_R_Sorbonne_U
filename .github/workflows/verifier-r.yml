@@ -37,6 +37,8 @@ jobs:
             any::gtsummary
             any::gt
             any::broom
+            any::questionr
+            any::FactoMineR
           dependencies: '"hard"'
           cache: always
           install-quarto: false
