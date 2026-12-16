@@ -14,6 +14,10 @@ Travaux pratiques, scripts et corrigés du cours.
 
 Le [répertoire des séries](tp/README.md) donne accès aux énoncés et aux corrigés.
 
+## Examen 2026-2027
+
+[Examen du 15 décembre 2026 : trois sujets, corrigés simplifiés et barème](examen/2026-2027/README.md).
+
 ## Préparer son travail
 
 Télécharger le dépôt avec **Code → Download ZIP**, puis décompresser le dossier. Ouvrir `Cours_R_Sorbonne_U.Rproj` et exécuter [installation.R](installation.R) pour préparer les bibliothèques. Pour la série 01 bis, exécuter son [installation complémentaire](tp/serie-01-bis-tableaux-descriptifs/installation.R). Pour la série 02, exécuter aussi son [installation complémentaire](tp/serie-02-analyse-multivariee/installation.R).
