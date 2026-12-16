@@ -14,7 +14,7 @@ Les corrigés utilisent les fonctions de R de base et des packages `questionr`, 
 
 ## Barème de correction
 
-Le barème a été rééquilibré pour cette session, compte tenu des interruptions de cours. Les documents originaux sont conservés tels qu'ils ont été distribués (4, 6, 4 et 6 points).
+Le barème a été rééquilibré pour cette session, compte tenu des interruptions de cours.
 
 | Partie | Points |
 | --- | ---: |
