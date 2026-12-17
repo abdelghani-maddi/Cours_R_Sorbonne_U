@@ -1,7 +1,5 @@
 # Master 2 Sociologie - R et RStudio - 2026-2027
 # Corrigé du sujet 2 : Fréquentation du cinéma
-# Exécuter les commandes dans l'ordre avec Ctrl + Entrée dans RStudio.
-# Les analyses sont non pondérées, comme demandé dans le sujet.
 
 # Installation uniquement si nécessaire :
 # install.packages(c("questionr", "dplyr", "tidyr", "gtsummary"))
